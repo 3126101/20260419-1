@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>筋トレメニュー提案アプリ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>筋トレメニュー提案アプリ</h1>
+        <p>筋トレしたい部位を選択してください。ランダムでメニューを提案します。</p>
+        <select id="bodyPartSelect">
+            <option value="">部位を選択</option>
+            <option value="chest">胸</option>
+            <option value="back">背中</option>
+            <option value="arms">腕</option>
+            <option value="legs">脚</option>
+            <option value="shoulders">肩</option>
+            <option value="abs">腹筋</option>
+        </select>
+        <button id="generateBtn">メニューを生成</button>
+        <div id="result" class="result"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
